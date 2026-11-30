@@ -1,8 +1,7 @@
 /*
- * The theme of phem/ui-base. Import it in the Tailwind entry of the app, after tailwindcss:
- *
- *     @import "tailwindcss";
- *     @import "../../vendor/phem/ui-base/assets/theme.css";
+ * The theme of phem/ui-base. Import it in the Tailwind entry of the app, after tailwindcss. The
+ * README shows the two import lines. Do not write them in this comment: AssetMapper does not skip
+ * a comment at the start of a file, and it then reads them as imports.
  *
  * The variables have the shadcn names, so a shadcn theme sets them too. Set your values in a
  * rule after the import. The default values give the look of the Tailwind demos of Base UI.

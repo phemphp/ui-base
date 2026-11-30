@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fix: AssetMapper no longer fails on `assets/theme.css` with `Unable to find asset "tailwindcss"`. The comment at the start of the file had the import lines, and AssetMapper read them as imports.
+
 ## 0.8.3
 
 - The package suggests `symfonycasts/tailwind-bundle`, to build the Tailwind CSS with AssetMapper and with no Node.js. Any build of Tailwind CSS v4 still works. The components do not change.
