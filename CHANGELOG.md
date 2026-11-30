@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.8.4
+
 - Fix: AssetMapper no longer fails on `assets/theme.css` with `Unable to find asset "tailwindcss"`. The comment at the start of the file had the import lines, and AssetMapper read them as imports.
 
 ## 0.8.3
