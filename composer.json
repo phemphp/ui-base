@@ -23,6 +23,7 @@
     },
     "suggest": {
         "symfony/asset-mapper": "To load the theme CSS of the package with the @phem/ui-base logical path",
+        "symfonycasts/tailwind-bundle": "To build the Tailwind CSS with AssetMapper, with no Node.js",
         "ext-intl": "For the `format` and `locale` props of Meter and Progress"
     },
     "autoload": {
