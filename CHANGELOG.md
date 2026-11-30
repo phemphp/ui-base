@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The package requires phem 0.11.0 (`phem/phem` `^0.11.0`). This release improves the language server of phem: renames, quick fixes, and completion and hover for the built-in controllers. The components do not change.
+
 ## 0.8.1
 
 - The package requires phem 0.10.2 (`phem/phem` `^0.10.2`), which requires the security release of Twig (`twig/twig` `^3.31.1`). The components do not change.
