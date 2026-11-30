@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.8.3
+
+- The package suggests `symfonycasts/tailwind-bundle`, to build the Tailwind CSS with AssetMapper and with no Node.js. Any build of Tailwind CSS v4 still works. The components do not change.
+
 ## 0.8.2
 
 - The package requires phem 0.11.0 (`phem/phem` `^0.11.0`). This release improves the language server of phem: renames, quick fixes, and completion and hover for the built-in controllers. The components do not change.
