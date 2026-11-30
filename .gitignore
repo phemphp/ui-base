@@ -9,4 +9,5 @@
 /.claude/
 /demo/composer.lock
 /demo/config/reference.php
+/demo/config/schema.json
 /demo/.phpunit.result.cache
