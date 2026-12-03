@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.8.5
+
 - The package requires phem 0.13.0 (`phem/phem` `^0.13.0`). The components do not change. The demo sets the title of each page with the `<Head>` component of phem.
 
 ## 0.8.4
