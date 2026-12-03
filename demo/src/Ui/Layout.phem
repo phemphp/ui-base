@@ -3,18 +3,21 @@
 namespace App\Ui;
 
 use Phem\Attribute\Component;
-use Phem\{Html, Node, Root};
+use Phem\{Head, Html, Node, Root};
 
 #[Component]
-function Document(string $title, Html $children): Node
+function Document(Html $children): Node
 {
     return (
         <html lang="en">
             <head>
                 <meta charset="utf-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
-                <title>{{ title }} · phem/ui-base</title>
-                <link rel="icon" href="data:," />
+                <Head>
+                    <title>phem/ui-base</title>
+                    <link rel="icon" href="data:," />
+                </Head>
+                {{ head() }}
                 {{ theme_script() }}
                 {{ palette_script(['base', 'shadcn']) }}
                 {{ importmap('app') }}
@@ -147,7 +150,10 @@ function OnThisPage(array $headings = []): Node
 function Shell(string $title, Html $children, ?string $current = null, array $headings = []): Node
 {
     return (
-        <Document title={{ title }}>
+        <Document>
+            <Head>
+                <title>{{ title }} · phem/ui-base</title>
+            </Head>
             <div className="mx-auto max-w-7xl md:flex md:justify-center md:gap-10 md:px-6">
                 <Sidebar current={{ current }} />
                 <main className="flex w-full max-w-3xl min-w-0 flex-col gap-6 px-4 py-10 md:px-0">

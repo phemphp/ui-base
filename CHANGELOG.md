@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The package requires phem 0.13.0 (`phem/phem` `^0.13.0`). The components do not change. The demo sets the title of each page with the `<Head>` component of phem.
+
 ## 0.8.4
 
 - Fix: AssetMapper no longer fails on `assets/theme.css` with `Unable to find asset "tailwindcss"`. The comment at the start of the file had the import lines, and AssetMapper read them as imports.
